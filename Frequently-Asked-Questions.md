@@ -1,11 +1,11 @@
 **Index**:
 - [Does lazy loading of image impacts SEO?](#does-lazy-loading-of-image-impacts-seo)
 - [How to load elements normally when JavaScript is disabled?](#how-to-load-images-normally-when-javascript-is-disabled)
-- [How to check if elements have been lazy loaded by Lozad](#how-to-check-if-elements-have-been-lazy-loaded-by-lozadjs)
+- [Is it possible to check if elements have been lazy loaded by Lozad?](#is-it-possible-to-check-if-elements-have-been-lazy-loaded-by-lozad)
 
 ### Does lazy loading of image impacts SEO?
 #### Answer
-Not sure, while Google mentions that it [executes JavaScript](https://webmasters.googleblog.com/2014/05/understanding-web-pages-better.html) while indexing a webpage via it's crawlers, several individuals have experienced a decrease in their webpage ranking when the site loads content via JavaScript. To avoid this situation and to tackle the worst case scenario which is when JavaScript is disabled, read the [following answer](#how-to-check-if-elements-have-been-lazy-loaded-by-lozadjs) mentioning the use of `<noscript>` element to share the actual source of images to crawlers.
+Not sure, while Google mentions that it [executes JavaScript](https://webmasters.googleblog.com/2014/05/understanding-web-pages-better.html) while indexing a webpage via it's crawlers, several individuals have experienced a decrease in their webpage ranking when the site loads content via JavaScript. To avoid this situation and to tackle the worst case scenario which is when JavaScript is disabled, read the [following answer](#how-to-load-images-normally-when-javascript-is-disabled) mentioning the use of `<noscript>` element to share the actual source of images to crawlers.
 
 ### How to load images normally when JavaScript is disabled?
 #### Solution
