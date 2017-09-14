@@ -2,6 +2,7 @@
 - [Does lazy loading of image impacts SEO?](#does-lazy-loading-of-image-impacts-seo)
 - [How to load elements normally when JavaScript is disabled?](#how-to-load-images-normally-when-javascript-is-disabled)
 - [Is it possible to check if elements have been lazy loaded by Lozad?](#is-it-possible-to-check-if-elements-have-been-lazy-loaded-by-lozad)
+- [How to support browsers in which IntersectionObserver is not supported?](#how-to-support-browsers-in-which-intersectionobserver-is-not-supported)
 
 ### Does lazy loading of image impacts SEO?
 #### Answer
@@ -25,4 +26,17 @@ Yes, `Lozad.js` adds `data-loaded="true"` attribute to the elements that have be
 
 ```html
 <img class="lozad" data-src="image.png" src="image.png" data-loaded="true" />
+```
+
+### How to support browsers in which IntersectionObserver is not supported?
+
+#### Solution
+IntersectionObsever API is available in latest version of Chrome, Firefox, IE Edge, Opera etc. To use `Lozad.js` in browsers where IntersectionObserver API is not supported as mentioned [here](http://caniuse.com/#feat=intersectionobserver), use it's [polyfill](https://www.npmjs.com/package/intersection-observer) before loading Lozad library.
+
+```html
+<!-- IntersectionObserver Polyfill -->
+<script src="https://raw.githubusercontent.com/w3c/IntersectionObserver/master/polyfill/intersection-observer.js"></script>
+
+<!-- Lozad.js -->
+<script src="https://cdn.jsdelivr.net/npm/lozad"></script>
 ```
