@@ -40,3 +40,17 @@ IntersectionObsever API is available in latest version of Chrome, Firefox, IE Ed
 <!-- Lozad.js -->
 <script src="https://cdn.jsdelivr.net/npm/lozad"></script>
 ```
+
+##### Loading this polyfill asynchronously on need (when Intersection Observer support is not available)
+```html
+<script type="text/javascript">
+if (!('IntersectionObserver' in window)) {
+    var script = document.createElement("script");
+    script.src = "https://raw.githubusercontent.com/w3c/IntersectionObserver/master/polyfill/intersection-observer.js";
+    document.getElementsByTagName('head')[0].appendChild(script);
+}
+</script>
+
+<!-- Lozad.js -->
+<script src="https://cdn.jsdelivr.net/npm/lozad"></script>
+```
