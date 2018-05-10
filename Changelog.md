@@ -1,5 +1,3 @@
-# Changelog
-
 ### v1.4.0 (April 22nd 2018)
 - Escaping special characters in the background image url
 - Updated list of sites using Lozad
