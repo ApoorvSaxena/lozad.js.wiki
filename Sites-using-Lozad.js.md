@@ -1,8 +1,12 @@
 Thousands of web apps are using Lozad.js, here's a few:
 * [gis.utah.gov](https://gis.utah.gov)
+* [fnal.gov](https://fnal.gov/)
+* [Bithumb](https://www.bithumb.com/)
 * [BNP PARIBAS](https://mabanque.bnpparibas/)
 * [Reitmans](https://www.reitmans.com/)
 * [Black Desert Online](https://www.blackdesertonline.com/)
+* [Resume Genius](https://resumegenius.com/)
+* [Ripley.com](https://simple.ripley.cl)
 * [Tradera](https://www.tradera.com/)
 * [Barkers](https://www.barkersonline.co.nz/)
 * [Promoda](http://www.promoda.com.mx/)
