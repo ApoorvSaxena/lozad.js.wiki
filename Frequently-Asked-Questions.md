@@ -3,6 +3,7 @@
 - [How to load elements normally when JavaScript is disabled?](#how-to-load-images-normally-when-javascript-is-disabled)
 - [Is it possible to check if elements have been lazy loaded by Lozad?](#is-it-possible-to-check-if-elements-have-been-lazy-loaded-by-lozad)
 - [How to support browsers in which IntersectionObserver is not supported?](#how-to-support-browsers-in-which-intersectionobserver-is-not-supported)
+- [Safari polyfill bug causing lozad to load images outside the viewport](#safari-polyfill-bug-causing-lozad-to-load-images-outside-the-viewport)
 
 ### Does lazy loading of image impacts SEO?
 #### Answer
@@ -54,3 +55,8 @@ if (!('IntersectionObserver' in window)) {
 <!-- Lozad.js -->
 <script src="https://cdn.jsdelivr.net/npm/lozad"></script>
 ```
+
+### Safari polyfill bug causing lozad to load images outside the viewport
+
+#### Solution
+The root cause is described in [w3c/IntersectionObserver#257](https://github.com/w3c/IntersectionObserver/issues/257). It's because the root box that the polyfill creates is too big. The fix is to either set the html div's height to 100% or to set doctype.
